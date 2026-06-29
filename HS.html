@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthy Life Medical Center 
+    </title>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+    }
+    header {
+        background-color: #4CAF50;
+        color: white;
+        padding: 1rem;
+        text-align: center;}
+        .container {
+        width: 80%;
+        margin: 20px;
+        padding: 20px;  
+    }   
+    label {
+        margin: 8px;
+        font-weight: bold;
+    }   
+    input {
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0;
+         border: 1px solid #181717;
+    }
+    .text-books {
+        width: 100%;
+        padding: 20px;
+    }
+    .radio-group,
+    .checkbox-group {
+        margin-bottom: 5px;
+    }
+.button {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        border: radius: 5px;
+        cursor: pointer;
+    }
+    .submit-button {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        width: 100px;
+        height: 40px;
+
+}.reset-button {
+        background-color: #f44336;
+        color: white;
+        width: 100px;
+        height: 40px;
+    }
+    </style>
+
+<body>
+    <img src="data:image/webp;base64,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" alt="Healthy Life Medical Center Logo">
+    <div class="container">
+        <h1>Healthy Life Medical Center</h1>
+        <form action="submit_form.php" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+
+            <br>
+            <label for="gender">Gender</label>
+            <div class="radio-group">
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">Female</label>
+            </div>
+            <label for="medical condition">Medical Condition</label>
+            <div class="checkbox-group">
+                <input type="checkbox" id="diabetes" name="medical_condition[]" value="diabetes">
+                <label for="diabetes">Diabetes</label>
+            <br>
+                <input type="checkbox" id="hypertension" name="medical_condition[]" value="hypertension">
+                <label for="hypertension">Hypertension</label>
+            <br>
+                <input type="checkbox" id="asthma" name="medical_condition[]" value="asthma">
+                <label for="asthma">Asthma</label>
+                <input type="checkbox" id="allergies" name="medical_condition[]" value="allergies">
+                <label for="allergies">Allergies</label>
+                <input type="checkbox" id="none" name="none" value="none">
+                <label for="none">None</label>
+            </div>
+            <br>
+            <br>
+            <label for="department">Department</label>
+            <select id="department" name="department" required>
+                <option value="">Select a department</option>
+                <option value="cardiology">general medicine</option>
+                <option value="neurology">pediatrics</option>
+                <option value="orthopedics">dentistry</option>
+                <option value="dermatology">laboratory</option>
+            </select>
+            <input type="submit" value="Submit" class="button">
+            <input type="reset" value="Reset" class="button">
+        </form>
+    </div>
+</body>
+</html>
